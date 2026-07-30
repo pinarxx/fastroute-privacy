@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FastRoute Gizlilik Politikası</title>
+  <meta name="description" content="FastRoute uygulaması gizlilik politikası">
+  <style>
+    :root {
+      color-scheme: light;
+      --blue: #0b84ff;
+      --deep: #102033;
+      --muted: #64748b;
+      --line: #dbeafe;
+      --bg: #f7fbff;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: var(--deep);
+      background: linear-gradient(180deg, #eef8ff 0%, var(--bg) 280px, #fff 100%);
+    }
+    main {
+      width: min(920px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 42px 0 64px;
+    }
+    header {
+      padding: 28px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: rgba(255, 255, 255, 0.86);
+      box-shadow: 0 18px 48px rgba(15, 67, 128, 0.08);
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+      font-weight: 900;
+      font-size: 24px;
+    }
+    .mark {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      background:
+        radial-gradient(circle at 72% 24%, #ffc44d 0 12%, transparent 13%),
+        linear-gradient(135deg, transparent 0 40%, #0b84ff 41% 58%, transparent 59%),
+        linear-gradient(180deg, #ffffff, #dff5ff);
+      border: 1px solid var(--line);
+      position: relative;
+      overflow: hidden;
+    }
+    .mark::after {
+      content: "";
+      position: absolute;
+      left: -15%;
+      right: -15%;
+      bottom: -8%;
+      height: 34%;
+      background: #10b7d4;
+      border-radius: 50% 50% 0 0;
+      opacity: .9;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(30px, 5vw, 48px);
+      line-height: 1.08;
+      letter-spacing: 0;
+    }
+    .updated {
+      margin: 0;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    section {
+      margin-top: 18px;
+      padding: 24px 28px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: var(--card);
+    }
+    h2 {
+      margin: 0 0 12px;
+      font-size: 22px;
+    }
+    p { margin: 0 0 12px; }
+    ul { margin: 0; padding-left: 20px; }
+    li { margin: 7px 0; }
+    a { color: var(--blue); font-weight: 800; }
+    footer {
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 14px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">
+        <span class="mark" aria-hidden="true"></span>
+        <span>Fast<span style="color: var(--blue)">Route</span></span>
+      </div>
+      <h1>Gizlilik Politikası</h1>
+      <p class="updated">Son güncelleme: 15 Temmuz 2026</p>
+    </header>
+
+    <section>
+      <h2>Genel Bilgi</h2>
+      <p>FastRoute, şehir keşfi ve rota planlama deneyimini kişiselleştirmek için çalışan bir seyahat planlama uygulamasıdır. Bu politika, FastRoute uygulamasında hangi verilerin işlendiğini ve bu verilerin ne amaçla kullanıldığını açıklar.</p>
+    </section>
+
+    <section>
+      <h2>Toplanan veya İşlenen Veriler</h2>
+      <ul>
+        <li>Hesap bilgileri: e-posta adresi ve giriş sağlayıcı bilgisi.</li>
+        <li>Profil tercihleri: ad, ana şehir, seyahat tarzı, ulaşım tercihi, bütçe seviyesi, para birimi, kişi sayısı ve dil tercihi.</li>
+        <li>Konum bilgisi: kullanıcı izin verirse mevcut konuma göre yakın şehir ve rota önerileri oluşturmak için kullanılır.</li>
+        <li>Kullanıcı katkıları: kullanıcıların eklediği mekanlar, açıklamalar, fotoğraflar, yorumlar, puanlar ve konum düzeltme bildirimleri.</li>
+        <li>Teknik veriler: uygulamanın çalışması, hata ayıklama ve güvenlik amacıyla cihaz ve bağlantı kaynaklı sınırlı teknik bilgiler.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Verilerin Kullanım Amaçları</h2>
+      <ul>
+        <li>Kullanıcı hesabını ve tercihlerini yönetmek.</li>
+        <li>Şehir, mekan ve rota önerilerini kişiselleştirmek.</li>
+        <li>Kullanıcıların mekan eklemesini, yorum yapmasını ve konum bildirmesini sağlamak.</li>
+        <li>Kayıtlı rotaları ve katkıları cihazlar arasında eşitlemek.</li>
+        <li>Güvenlik, kötüye kullanım önleme ve hizmet kalitesini iyileştirmek.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Konum Verisi</h2>
+      <p>Konum izni yalnızca kullanıcı izin verirse kullanılır. Konum, yakın şehirleri ve daha uygun rota önerilerini göstermek için işlenir. Kullanıcı cihaz ayarlarından konum iznini istediği zaman kapatabilir.</p>
+    </section>
+
+    <section>
+      <h2>Kullanıcı Katkıları ve Herkese Açık İçerik</h2>
+      <p>Kullanıcıların eklediği mekanlar, yorumlar, puanlar, fotoğraflar veya konum düzeltmeleri uygulama içinde diğer kullanıcılara gösterilebilir. Kullanıcı, kişisel veya hassas bilgileri herkese açık yorum ve mekan açıklamalarına yazmamalıdır.</p>
+    </section>
+
+    <section>
+      <h2>Üçüncü Taraf Hizmetler</h2>
+      <p>FastRoute aşağıdaki üçüncü taraf hizmetlerle çalışabilir:</p>
+      <ul>
+        <li>Supabase: hesap, kimlik doğrulama, veri tabanı ve kullanıcı katkılarının saklanması.</li>
+        <li>Google OAuth: Google ile giriş yapılması.</li>
+        <li>Harita ve konum servisleri: rota ve harita gösterimi için.</li>
+      </ul>
+      <p>Bu hizmetlerin kendi gizlilik politikaları ve veri işleme koşulları geçerlidir.</p>
+    </section>
+
+    <section>
+      <h2>Veri Saklama</h2>
+      <p>Hesap ve kullanıcı katkıları, hizmeti sunmak için gerekli olduğu sürece saklanabilir. Kullanıcı hesabını silmek veya verilerinin kaldırılmasını istemek için geliştirici iletişim adresinden talepte bulunabilir.</p>
+    </section>
+
+    <section>
+      <h2>Veri Güvenliği</h2>
+      <p>FastRoute, kullanıcı verilerini korumak için makul teknik ve idari önlemler kullanır. Ancak internet üzerinden veri aktarımında yüzde yüz güvenlik garanti edilemez.</p>
+    </section>
+
+    <section>
+      <h2>Çocuklara Yönelik Kullanım</h2>
+      <p>FastRoute çocuklara özel olarak tasarlanmamıştır. Uygulama genel seyahat planlama amacıyla kullanılır.</p>
+    </section>
+
+    <section>
+      <h2>Kullanıcı Hakları</h2>
+      <p>Kullanıcılar hesapları, katkıları veya kişisel verileri hakkında erişim, düzeltme veya silme talebinde bulunabilir.</p>
+    </section>
+
+    <section>
+      <h2>İletişim</h2>
+      <p>Gizlilik politikası veya veri talepleri için bizimle iletişime geçebilirsin:</p>
+      <p><a href="mailto:pinarbenk2@gmail.com">pinarbenk2@gmail.com</a></p>
+    </section>
+
+    <footer>© 2026 FastRoute</footer>
+  </main>
+</body>
+</html>
